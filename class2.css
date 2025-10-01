@@ -1,0 +1,39 @@
+.so{
+    position: relative;
+}
+.so img{
+    width: 500px;
+}
+.f{
+    position: absolute;
+    background-color: brown;
+    width: 50px;
+    height: 50px;
+    top: 1%;
+    right: 80%;
+}
+.g{
+    
+    position: absolute;
+    background-color: brown;
+    width: 50px;
+    height: 50px;
+    top: 45%;
+    right: 64%;
+}
+.h{
+    position: absolute;
+    background-color: brown;
+    width: 50px;
+    height: 50px;
+    top: 45%;
+    left: %;
+}
+.i{
+    position: absolute;
+    background-color: brown;
+    width: 50px;
+    height: 50px;
+    bottom: 1%;
+    left: 17%;
+}

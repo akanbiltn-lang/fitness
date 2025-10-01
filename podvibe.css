@@ -1,0 +1,107 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(141,177,245,0.285);
+    margin: 0%;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+nav{
+     background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+}
+.middle{
+    display: flex;
+    gap: 40px;
+}
+.logo{
+    font-weight: bold;
+    font-size: xx-large;
+}
+.middle a, .left{
+    font-size: large;
+}
+.left{
+    background-color: rgb(0,0,44);
+    color: white;
+    border-radius: 8px;
+    padding: 8px 25px;
+
+}
+header{
+    display: flex;
+    gap: 10px;
+    padding: 10px 30px;
+}
+
+header img{
+    width: 100%;
+}
+.side1{
+    background-color: white;
+    flex: 1;
+    padding: 20px;
+    border-radius: 30px;
+}
+.side2{
+    flex: 1;
+    position: relative;
+}
+audio{
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+}
+#my{
+    border-radius: 30px;
+}
+.letter{
+    letter-spacing: 4px;
+}
+.side1 h1{
+    font-size: 4rem;
+    margin: 0%;
+
+}
+.info{
+    font-size: 1.2rem;a
+    max-width: 75%;
+}
+#button2{
+    background-color: white;
+    color: rgb(7, 7, 27);
+    border-radius: 8px;
+    padding: 8px 25px;
+    border: solid 1px rgb(7, 7, 27);
+}
+.pc{
+    display: flex;
+    margin-top: 100px;
+    gap: 2%;
+}
+.pc div img{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+}
+.pics{
+    margin-left: -30px;
+}
+span{
+    font-weight: bolder;
+    display: block;
+}
+#down{
+    display: flex;
+    justify-content: space-evenly;
+}
+/* .me{
+    background-color: rgb(51, 43, 43);
+} */

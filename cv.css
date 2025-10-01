@@ -1,0 +1,42 @@
+.w3{
+    background-color:paleturquoise;
+    width: fit-content;
+}
+button{
+    margin-bottom: 20px;
+    margin-left: 350px;
+    border-radius: 20px;
+    padding-left: 200px;
+    padding-right: 200px;
+    border: none;
+    cursor: pointer;
+}
+.s4{
+    text-align: right;
+    text-decoration: blue;
+}
+.p1{
+    text-align: center;
+}
+.c1{
+    text-align: center;
+}
+.c2{
+    text-align: center;
+}
+.c3{
+    text-align: center;
+}
+
+.p2{
+    margin-left: 300px;
+}
+.p3{
+    margin-left: 350px;
+} 
+.p4{
+    padding-right: 200px;
+}
+.s1{
+    background-color: blue;
+}

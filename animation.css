@@ -1,0 +1,83 @@
+.me{
+    background-color: rgb(64, 64, 90);
+    width: 200px;
+    height: 200px;
+    animation-name: move;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite; 
+ }
+
+@keyframes move{
+       from{
+        transform: translate(0%);
+       }
+       to{
+        transform: translate(80vw);
+       }
+} 
+
+
+
+.you{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    animation-name: movement;
+    animation-timing-function: linear;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes movement{
+    0%{
+        transform: translate(0vw, 0vh);
+    }
+    20%{
+         transform: translate(2vw, 50vh);
+    }
+    40%{
+        transform: translate(6vw, 0vh);
+    }
+    60%{
+        transform: translate(8vw, 50vh);
+    }
+    80%{
+        transform: translate(10vw, 0vh);
+    }
+    100%{
+        transform: translate(12vw, 50vh);
+    }
+    120%{
+        transform: translate(14vw, 0vh);
+    }
+    140%{
+        transform: translate(16vw, 50vh);
+    }
+    160%{
+        transform: translate(18vw, 0vh);
+    }
+    180%{
+        transform: translate(120vw, 50vh);
+    }
+}
+
+.her{
+    background-color: rgb(64, 64, 90);
+    width: 200px;
+    height: 200px;
+    animation-name: bounce;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+} 
+
+
+ @keyframes bounce{
+     from{
+        transform: translateX(0vw);
+       }
+       to{
+        transform: translateY(100vh);
+       }
+} 

@@ -1,0 +1,19 @@
+body{
+                background: radial-gradient(red 40%, rgb(0, 255, 191) 40%);
+            }
+            h1{
+                color: white;
+            }
+            p{
+                background-color: gray;
+                color: white;
+            }
+            #p1{
+               
+            }
+            .odd{
+                color: brown;
+            }
+            .even{
+                color: blue;
+            }

@@ -1,0 +1,36 @@
+.mobile{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    display: none;
+}
+.lol1{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    margin-top: 5px;
+}
+.tablet{
+    height: 200px;
+    width: 200px;
+    background-color: yellow;
+    margin-top: 5px;
+    display: none;
+}
+
+@media screen and (max-width: 767px) {
+    .mobile{
+        display: block;
+    }
+    .lol1{
+        display: none;
+    }
+}
+@media (min-width:767px) and (max-width: 1023px) {
+    .tablet{
+        display: block;
+    }
+    .lol1{
+        display: none;
+    }
+}

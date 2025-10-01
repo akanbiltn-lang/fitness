@@ -1,0 +1,395 @@
+
+header{
+    position: relative;
+    background-image: url(photo9.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    padding: 40px;
+    color: white;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    align-items: center;
+    padding: 10px 20px;
+}
+.get{
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: black;
+}
+.popula{
+    display: flex;
+    position: absolute;
+    bottom: 7%;
+    left: 7%;
+    gap: 10px;
+}
+.popula span{
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 5px 12px;
+    border: none;
+    border-radius: 20px;
+
+}
+.daily{
+     font-size: larger;
+     margin-bottom: -50px;
+     margin-top: 40px;
+}
+.med{
+     font-size: 5rem;
+     max-width: 60%;
+}
+.trust{
+    position: absolute;
+    right: 5%;
+    bottom: 10%;
+    backdrop-filter: blur(10px);
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    padding: 10px;
+}
+.pic1{
+    width: 50px;
+    height: 50px;
+    border-radius: 80px;
+}
+.pic2{
+    width: 50px;
+    height: 50px;
+    border-radius: 80px;
+    margin-left: -20px;
+}
+.pic3{
+    width: 50px;
+    height: 50px;
+    border-radius: 80px;
+    margin-left: -20px;
+}
+.plus{
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 3px 10px;
+}
+.second{
+    padding: 30px;
+}
+.tri{
+    display: flex;
+    gap: 10px;
+
+}
+.red1{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    
+}
+.red2{
+     width: 300px;
+     height: 300px;
+     border-radius: 20px;
+}
+.red3{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+}
+.stom1{
+     position: absolute;
+     background-color: rgba(255, 255, 255, 0.2);
+     color: white;
+    width: 280px;
+    bottom: 2%;
+    padding: 20px;
+
+}
+
+.rop{
+    position: relative;
+}
+.rop2{
+    position: relative;
+}
+.stom2{
+    position: absolute;
+    width: 280px;
+    bottom: 2%;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 20px;
+}
+.rop3{
+     position: relative;
+}
+.stom3{
+       position: absolute;
+    width: 280px;
+    bottom: 2%;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 20px;
+}
+.fam{
+    position: relative;
+}
+.fam2{
+    position: absolute;
+    bottom: 3%;    
+}
+.fam img{
+    width: 400px;
+    height: 400px;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+.your{
+    display: flex;
+    gap: 80px;
+}
+.sec3{
+    position: relative;
+    background-image: url(photo6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    padding: 50px 100px;
+}
+.com1{
+      width: 50px;
+    height: 50px;
+    border-radius: 80px;
+}
+.com2{
+      width: 50px;
+    height: 50px;
+    border-radius: 80px;
+    margin-left: -20px;
+}
+.com3{
+      width: 50px;
+    height: 50px;
+    border-radius: 80px;
+    margin-left: -20px;
+}
+.rom{
+    position: absolute;
+    left: 8%;
+    bottom: 10%;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    width: 200px;
+    height: 200px; 
+    border-radius: 10px;
+    padding: 10px;
+}
+.er{
+    width: 100px;
+    height: 130px;
+    border-radius: 15px;
+}
+.do{
+    position: absolute;
+      display: flex; 
+     backdrop-filter: blur(10px); 
+    width: 200px;
+    height: 140px;
+    color: white;
+    width: 300px;
+    right: 30%;
+    bottom: 10%;
+    gap: 10px;
+    padding: 10px;
+}
+.where{
+    font-size: 3rem;
+    width: 480px;
+    margin: 0%;
+}
+.por1{
+    width: 300px;
+     height: 300px;
+     border-radius: 20px;
+}
+.por2{
+    width: 300px;
+     height: 300px;
+     border-radius: 20px;
+}
+.por3{
+    width: 300px;
+     height: 300px;
+     border-radius: 20px;
+}
+.por4{
+    width: 380px;
+     height: 360px;
+     border-radius: 20px;
+}
+.yo{
+    position: relative;
+}
+.yo1{
+    position: absolute;
+    width: 280px;
+    bottom: 1%;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 20px;
+}
+.hi{
+    position: relative;
+}
+.yo2{
+     position: absolute;
+    width: 280px;
+    bottom: 1%;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 20px;
+}
+.ji{
+    position: relative;
+}
+.yo3{
+    position: absolute;
+    width: 280px;
+    bottom: 1%;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 20px;
+}
+.ui{
+    display: flex;
+    gap: 20px;
+}
+.sd{
+    position: absolute;
+    width: 210px;
+    height: 120px;
+    backdrop-filter: blur(5px); 
+     color: white;
+    top: 1%;
+    left: 1%;
+    padding: 8px;
+}
+.bn{
+    position: relative;
+}
+.in{
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    width: 100px;
+    padding: 10px 20px;
+}
+.what{
+    background-color: rgb(218, 211, 211);
+    width: 500px;
+    height: 150px;
+    border-radius: 15px;
+}
+.new{
+    padding: 8px 18px;
+    width: 400px;   
+}
+.what2{
+    background-color: rgb(218, 211, 211);
+    width: 500px;
+    height: 50px;
+    border-radius: 15px;
+}
+.dif{
+    padding: 8px 18px;
+}
+.what3{
+    background-color: rgb(218, 211, 211);
+    width: 500px;
+    height: 40px;
+    border-radius: 15px;
+}
+.hom{
+    padding: 8px 18px;
+}
+.there{
+    background-color: rgb(218, 211, 211);
+    width: 500px;
+    height: 50px;
+    border-radius: 15px;
+}
+.are{
+    padding: 8px 18px;
+}
+.mk{
+    display: flex;
+    gap: 20px;
+}
+.view{
+   background-color: black;
+   width: 150px;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: white;
+}
+.lp{
+    display: flex;
+    justify-content: space-between;
+}
+.dolor{
+    width: 400px;
+    height: 300px;
+    background-color: rgb(218, 211, 211);
+    border-radius: 20px;
+}
+.ko{
+    padding: 3px 15px;
+    margin: 0%;
+    /* width: ; */
+}
+.meet{
+    display: flex;
+    gap: 20px;
+}
+.start{
+    background-color: white;
+    color: black;
+    padding: 10px 40px;
+    border-radius: 20px;
+}
+.as{
+    display: flex;
+    justify-content: space-between;
+}
+.az{
+    background-image: url(photo4.jpeg);
+    margin-top: 20px;
+    padding: 20px 80px;
+    color: white;
+}
+.ax{
+    margin-top: -4px;
+}
+.ac{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.av{
+    display: flex;
+    gap: 80px;
+}
+.instructor{
+    padding: 10px 80px;
+}

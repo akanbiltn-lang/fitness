@@ -1,0 +1,59 @@
+body{
+    background-color: beige;
+}
+.ass{
+    background-color: azure;
+    color: black;
+    height: 30ox;
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    align-items: center;
+}
+.lol{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+button{
+    background-color: rgb(20, 20, 78);
+    color: white;
+    border-radius: 10px;
+    padding: 10px 40px;
+}
+ #go{
+    border-radius: 20px;
+    width: 380px;
+    margin-top: 50px;
+    margin-righ                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           t: 30px; 
+}
+.st{
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    gap: 180px;
+    
+}
+.low{
+    background-color: antiquewhite;
+    padding-top: 200px;
+    margin-top: 50px;
+    margin-left: 20px;
+    border-radius: 30px;
+    padding: 50px 100px;
+}
+#rt{
+    background-color: white;
+    color: black;
+}
+#we{
+    display: flex;
+    gap: 5px;
+}
+#down{
+    display: flex;
+    justify-content: space-evenly;
+}
+.ui{
+    display: block;
+}

@@ -1,0 +1,118 @@
+a{
+    text-decoration: none;
+    color: white;
+}
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+   display: flex;
+   justify-content: space-between;
+   height: 20px;
+   padding: 10px 30px;
+   margin-top: 28px;
+   position: sticky;
+   top: 0%;
+   z-index: 1;
+
+   
+}
+.john{
+    font-weight: bolder;
+
+}
+.home{
+    display: flex;
+    gap: 30px;
+}
+.ava{
+    background-color: rgb(226, 174, 105);
+    margin: 19px 0px;
+    border-radius: 10px;
+    padding: 3px 10px;
+}
+header{
+    display: flex; 
+    background-color: black;
+    color: white;
+    height: 600px;
+    padding: 40px;
+}
+.akanbi{
+    font-size: 3rem;
+    max-width: 56%;
+    margin: -10px;
+}
+.ak{
+    color: red;
+}
+.create{
+    font-size: 1.1rem;
+    max-width: 430px;
+    
+}
+.in1{
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 40px;
+}
+.in2{
+    border-radius: 8px;
+    padding: 10px 40px;
+}
+.po{
+    position: relative;
+}
+
+.po img {
+    width: 500px;
+}
+.uix{
+    background-color: black;
+    border-radius: 8px;
+    padding: 2px;
+     position: absolute;
+     color: white;
+     top: 30%; 
+ }
+.me{
+    background-color: black;
+    border-radius: 8px;
+    padding: 2px;
+    position: absolute;
+    color: white;
+    top: 60%;
+}
+.me2{
+background-color: black;
+    border-radius: 8px;
+    padding: 2px;
+    position: absolute;
+    color: white;
+    bottom: 50%;
+    right: 1%;
+} 
+.de{
+    background-color: black;
+    border-radius: 8px;
+    padding: 2px;
+    position: absolute;
+    color: white;
+    bottom: 0.5%;
+    left: 45%;
+}
+
+.pic{
+    position: absolute;
+    top: 100px;
+}  
+
+.down{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}

@@ -1,0 +1,26 @@
+div{
+    background-image: url(images.jpeg);
+    width: 500px;
+    height: 400px;
+    overflow-y: scroll;
+    text-align: center;
+}
+body{
+  background-color: beige;
+
+}
+.heading1{
+    color: blue;
+}
+#para{
+    color: brown;
+}
+.heading2{
+    color: blue;
+}
+.plo{
+    color: brown;
+}
+.heading3{
+    color: blue;
+}

@@ -1,0 +1,44 @@
+.rom{
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    transform: translate(200px,50px);
+    
+}
+.rom1{
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    transform: scale(2);
+}
+.rom2{
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    transform: rotate(-20deg);
+}
+.rom3{
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    transform: skew(40deg);
+}
+.rom4{
+    background-color: blue;
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: linear;
+    transition-delay: 1s;
+}
+.rom4:hover{
+       background-color: brown;
+       color: white;
+       transform: skew(20deg);
+}

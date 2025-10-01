@@ -1,0 +1,33 @@
+body{
+    background-color: wheat;
+    /* background-image: url(ke23.jpg); */
+    border: 3px solid;
+    display: flow-root;
+    
+}
+#image{
+    float: left;
+    margin-right: 10px;
+}
+#image1{
+    float: right;
+    margin-left: 10px;
+}
+.heading1{
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 5px 5px 3px black;
+    text-decoration-line: underline;
+    text-decoration-color: red;
+    text-decoration-style: double;
+    text-decoration-thickness: 4px;
+}
+.slow{
+    text-align: justify;
+    text-align-last: right ;
+    text-indent: 20px;
+    line-height: 30px;
+}
+.heading2{
+    word-spacing: 20px;
+}

@@ -1,0 +1,22 @@
+a{
+    text-decoration: none;
+    color: black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    
+}
+.home{
+    display: flex;
+    gap: 80px;
+}
+.buy{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+}
+/* .wear{
+    align-items: center;
+} */
